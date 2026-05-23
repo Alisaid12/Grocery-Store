@@ -44,9 +44,9 @@ def delete_product(connection, product_id):
 if __name__ == "__main__":
     connection = get_sql_connection()
     # print(get_all_product(connection))
-    # print(insert_new_product(connection, {
-    #     'name':'cabbage',
-    #     'uom_id': '1',
-    #     'price_per_unit': '30'
-    # }))
-    print(delete_product(connection, 2))
+    print(insert_new_product(connection, {
+        'name':'cabbage',
+        'uom_id': '1',
+        'price_per_unit': '30'
+    }))
+#     print(delete_product(connection, 2))
